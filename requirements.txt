@@ -1,0 +1,21 @@
+numpy>=2.0
+pandas>=2.2
+scikit-learn>=1.5
+xgboost>=2.0
+lightgbm>=4.0
+shap>=0.46
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.20
+streamlit>=1.40
+joblib>=1.4
+# notebooks and deliverables
+nbformat>=5.9
+nbconvert>=7.16
+ipykernel>=6.29
+python-docx>=1.1
+python-pptx>=1.0
+openpyxl>=3.1
+# tests and screenshots
+pytest>=8.0
+playwright>=1.45

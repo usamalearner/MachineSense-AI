@@ -1,0 +1,6 @@
+label,name,positives_train,positives_test,threshold,precision,recall,f1,tn,fp,fn,tp,reliable
+TWF,Tool wear failure,36,10,0.05,0.06172839506172839,0.5,0.10989010989010989,1914,76,5,5,True
+HDF,Heat dissipation failure,86,29,0.14999999999999997,0.90625,1.0,0.9508196721311475,1968,3,0,29,True
+PWF,Power failure,82,13,0.30999999999999994,1.0,1.0,1.0,1987,0,0,13,True
+OSF,Overstrain failure,82,16,0.5299999999999999,1.0,1.0,1.0,1984,0,0,16,True
+RNF,Random failure,15,4,0.05,0.125,0.5,0.2,1982,14,2,2,False

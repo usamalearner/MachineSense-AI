@@ -1,0 +1,55 @@
+{
+  "selected_model": "Random Forest (tuned)",
+  "selection_rule": "highest 5-fold CV PR-AUC on the training set, F1 as tie-break",
+  "decision_threshold": 0.4799999999999999,
+  "threshold_rule": "maximises F1 on out-of-fold training predictions",
+  "test_metrics_default_0.5": {
+    "threshold": 0.5,
+    "accuracy": 0.9925,
+    "precision": 0.9491525423728814,
+    "recall": 0.8235294117647058,
+    "f1": 0.8818897637795275,
+    "roc_auc": 0.9826604554865425,
+    "pr_auc": 0.8864699250941734,
+    "specificity": 0.9984472049689441,
+    "fpr": 0.0015527950310559005,
+    "fnr": 0.17647058823529413,
+    "tn": 1929,
+    "fp": 3,
+    "fn": 12,
+    "tp": 56
+  },
+  "test_metrics_tuned_threshold": {
+    "threshold": 0.4799999999999999,
+    "accuracy": 0.991,
+    "precision": 0.890625,
+    "recall": 0.8382352941176471,
+    "f1": 0.8636363636363636,
+    "roc_auc": 0.9826604554865425,
+    "pr_auc": 0.8864699250941734,
+    "specificity": 0.9963768115942029,
+    "fpr": 0.0036231884057971015,
+    "fnr": 0.16176470588235295,
+    "tn": 1925,
+    "fp": 7,
+    "fn": 11,
+    "tp": 57
+  },
+  "n_rows": 10000,
+  "n_train": 8000,
+  "n_test": 2000,
+  "failures_total": 339,
+  "failures_train": 271,
+  "failures_test": 68,
+  "seed": 42,
+  "failure_type_overall": {
+    "micro_f1": 0.5652173913043478,
+    "macro_f1": 0.6521419564042515,
+    "hamming_loss": 0.01
+  },
+  "label_facts": {
+    "rows_with_two_or_more_modes": 24,
+    "failures_without_any_mode": 9,
+    "mode_labels_without_machine_failure": 18
+  }
+}
