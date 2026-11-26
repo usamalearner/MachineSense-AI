@@ -8,5 +8,7 @@ kaggle.json
 *.log
 ~$*
 .pytest_cache/
+presentations/*.md
 # large intermediate model files (the final model in models/ is kept)
 results/experiment_results/*.joblib
+submission
